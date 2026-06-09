@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>  Portifólio Pessoal | Suelen da Silva</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+     <!-- Cabeçalho com menu fixo e botao de tema-->
+     <header> 
+        <div class="logo"> Meu Portifólio </div>
+        <nav>
+            
+                <a href="#sobre"> Sobre Mim </a>
+                <a href="#formacao"> Formação </a>
+                <a href="#portifolio"> Portifólio </a>
+                <a href="#contato"> Contato </a>
+            
+        </nav> 
+        <button id="toggle-theme" class="theme-btn">Mudar Tema</button>
+      </header>
+
+      <!--SEção sobre mim-->
+      <section id="sobre" class="section">
+           <div class="container">
+               <h2>Sobre Mim</h2>
+               <p>Meu nome é Suelen,tenho 23 anos e moro em Cachoeiras de Macacu uma cidade que fica localizada no interior do estado do Rio de Janeiro,sou estudante da uninter faço tecnologo de Analise e desenvolvimento de Sistemas, no meu tempo livre gosto de aproveitar com a minha familia e meu namorado. Gosto também de ouvir músicas, ler livros, assistir filmes, séries e animes.</p>
+
+           </div>
+       </section>
+     <!--Seção 2: Formação-->
+     <section id="formação" class="section">
+         <div class="container">
+              <h2>Formação acadêmica & Cursos</h2>
+              <div class="card-grid">
+                <!--Elementos estruturados em formato de cartões para melhor design-->
+                <div class="card">
+                    <h3>Tecnologo em Analise e desenvolvimento de Sistemas</h3>
+                    <p><strong>Instituição:</strong>UNINTER</p>
+                    <p><strong>Status:</strong> Em andamento (2026)</p>
+
+                </div>
+                <div class="card">
+                    <h3>Curso de indiomas</h3>
+                    <p><strong>Inglês:</strong> Nível Iniciante</p>
+
+                </div>
+                <div class="card">
+                    <h3>Cursos Complementares</h3>
+                    <p>Logica de programação, HTML, de Gustavo Guanabara</p>
+
+                </div>
+              </div>
+
+         </div>
+
+     </section>
+
+     <!-- Seção 3: Portifolio-->
+      <section id="portifolio" class="section">
+        <div class="container"> 
+             <h2>Meu Portifólio</h2>
+             <P>Confira alguns projetos que desenvolvi durante meus estudos: </P>
+             <div class="card-grid"></div>
+             <div class="card">
+                <h3>Projeto 01 - Calculadora </h3>
+                <p> Projeto desenvolvido utilizando HTML, CSS e JavaScript para realizar calculos básicos.</p>
+                <a href="calculadora/index..html" target="_blank" class="project-link">Ver Código</a>
+
+             </div>
+             <div class="card">
+                <h3>Projeto 02- Lista de tarefas</h3>
+                <p>Aplicação para gerenciamento de tarefas com adiçaõ e remoção de intens.</p>
+               <a href="Lista de tarefas/index.html" target="_blank" class="project-link">Ver Código</a>
+             </div>
+        </div>
+      </section>
+    <!-- Seção 4: Contato com Formulário-->
+    <section id="contato" class="section">
+        <div class="container">
+            <h2>Contato</h2>
+            <p>Entre em contato comigo preenchendo o Formulário abaixo:</p>
+            <!--Formulario com id para captura e tratamento no JS-->
+            <form id="contact-form" class="form-style">
+                <div class="form-group">
+                    <label for="nome">Nome Completo:</label>
+                    <input type="text" id="nome" name="nome" placeholder="Digite seu nome">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">E-mail:</label>
+                    <input type="text" id="email" name="email" placeholder="exemplo:dominique@gmail.com">
+                 </div>
+
+           
+                <div class="form-group">
+                    <label for="mensagem">Mensagem:</label>
+                    <textarea  id="mensagem" name="mensagem" rows="5" placeholder="Sua mensagem..."></textarea>
+
+                </div>
+                <button type="submit" class="submit-btn">Enviar Mensagem</button>
+              </form>
+        </div>
+
+    </section>
+
+    <!--Rodape simples-->
+    <footer>
+        <p>&copy; 2026 - Desenvolvido por Suelen da Silva para fins acadêmicos.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
